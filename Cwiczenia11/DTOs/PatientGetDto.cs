@@ -6,7 +6,7 @@ public class PatientGetDto
     public string FirstName { get; set; }
     public string LastName { get; set; }
     public int Age { get; set; }
-    public string Sex { get; set; } // Zmieniamy z bit/bool na string, bo JSON oczekuje "Male"/"Female"
+    public string Sex { get; set; }
     public List<AdmissionDto> Admissions { get; set; } = new();
     public List<BedAssignmentDto> BedAssignments { get; set; } = new();
 }
